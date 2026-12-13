@@ -1,0 +1,15 @@
+# Explicit Bilinear Multiplication Tensor over F_5
+# Algebra: T_5 = F_5[x]/(x^5) ~= C_5 ~= C_5^-
+# Modulus (c_0..c_5): 0 0 0 0 0 1
+# Dimension: 5 | Rank: 10 | Symmetric (U=V): Yes
+# Format: u_0..u_4 v_0..v_4 w_0..w_4 (entries in F_5)
+04142 04142 03333
+10000 10000 13014
+41113 41113 02423
+41111 41111 01440
+22433 22433 02103
+42431 42431 00112
+33423 33423 04103
+23420 23420 03102
+41002 41002 03424
+00014 00014 03324

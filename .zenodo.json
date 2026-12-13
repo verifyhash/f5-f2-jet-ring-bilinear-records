@@ -1,0 +1,31 @@
+{
+  "title": "Explicit Bilinear Multiplication Tensors for Finite-Field Jet Rings and Truncated/Cyclic Algebras over F_2 and F_5",
+  "upload_type": "software",
+  "description": "Sixteen explicitly verified bilinear multiplication tensors over F_2 and F_5, establishing R_{F_2}(T_11) <= 35 (improving Cenk-Ozbudak 2011 / Wang 2026 UB 36), primary F_2 jet-ring upper bounds R_{F_2}(F_8[t]/(t^2)) <= 16 (C_14 <= 35), R_{F_2}^{sym}(F_16[t]/(t^2)) <= 24 (C_10 <= 27), and R_{F_2}(F_8[t]/(t^3)) <= 28, plus ten explicit symmetric (U=V) F_5 jet-ring and cyclic/negacyclic tensors constructed via Riemann-Roch evaluation on the maximal elliptic curve y^2 = x^3 + 3x over F_5.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "finite fields",
+    "jet rings",
+    "truncated polynomial multiplication",
+    "cyclic convolution",
+    "elliptic curves",
+    "Chudnovsky-Chudnovsky"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/f5-f2-jet-ring-bilinear-records/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
